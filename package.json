@@ -57,7 +57,7 @@
     "test:coverage": "vp test run --coverage",
     "test:watch": "vp test watch",
     "prepublishOnly": "npm run build",
-    "release": "standard-version"
+    "release": "commit-and-tag-version"
   },
   "dependencies": {
     "find-babel-config": "^2.1.2",
@@ -68,9 +68,15 @@
     "@babel/plugin-syntax-dynamic-import": "^7.8.3",
     "@babel/plugin-transform-modules-commonjs": "^7.28.6",
     "@vitest/coverage-v8": "^4.1.0",
+    "commit-and-tag-version": "^13.1.2",
     "common-tags": "^1.8.2",
-    "standard-version": "^9.5.0",
     "vite-plus": "^0.1.12"
+  },
+  "overrides": {
+    "dotgitignore": {
+      "minimatch": "^3.1.5",
+      "brace-expansion": "^5.0.8"
+    }
   },
   "engines": {
     "node": ">=22"
