@@ -1,7 +1,7 @@
 {
-  "name": "babel-plugin-module-resolver",
+  "name": "@arijs/babel-plugin-module-resolver",
   "version": "5.0.3",
-  "description": "Module resolver plugin for Babel",
+  "description": "Module resolver plugin for Babel (AriJS fork of tleunen/babel-plugin-module-resolver)",
   "keywords": [
     "alias",
     "babel",
@@ -15,6 +15,10 @@
     "resolver",
     "rewrite"
   ],
+  "homepage": "https://github.com/arijs/babel-plugin-module-resolver#readme",
+  "bugs": {
+    "url": "https://github.com/arijs/babel-plugin-module-resolver/issues"
+  },
   "license": "MIT",
   "author": {
     "name": "Tommy Leunen",
@@ -23,7 +27,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/tleunen/babel-plugin-module-resolver.git"
+    "url": "https://github.com/arijs/babel-plugin-module-resolver.git"
   },
   "files": [
     "dist"
@@ -38,11 +42,15 @@
       "default": "./dist/index.mjs"
     }
   },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "fmt": "vp fmt -c .oxfmtrc.json .",
     "fmt:check": "vp fmt --check -c .oxfmtrc.json .",
     "lint": "vp lint -c .oxlintrc.json .",
     "build": "vp pack",
+    "prepare": "npm run build",
     "check": "npm run fmt:check && npm run lint",
     "pretest": "npm run check",
     "test": "vp test run",

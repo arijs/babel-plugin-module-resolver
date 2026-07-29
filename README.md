@@ -1,4 +1,14 @@
-# babel-plugin-module-resolver
+# @arijs/babel-plugin-module-resolver
+
+> **This is a fork.** It publishes
+> [`tleunen/babel-plugin-module-resolver`](https://github.com/tleunen/babel-plugin-module-resolver)
+> under the `@arijs` scope, built from that project's modernized build tooling.
+> That work drops the `glob` dependency, and with it the `minimatch` →
+> `brace-expansion` chain that carries
+> [GHSA-mh99-v99m-4gvg](https://github.com/advisories/GHSA-mh99-v99m-4gvg).
+> Behaviour and options are unchanged from upstream 5.0.3 — only the package
+> name and the packaging differ. Prefer the upstream package once it ships a
+> release with these changes.
 
 [![Maintenance Status][status-image]][status-url] [![NPM version][npm-image]][npm-url] [![Build Status Linux][circleci-image]][circleci-url] [![Build Status Windows][appveyor-image]][appveyor-url] [![Coverage Status][coverage-image]][coverage-url]
 
